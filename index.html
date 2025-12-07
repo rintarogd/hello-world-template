@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Claude Code ワークショップで作成したHello Worldページです">
+    <title>Hello World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Hello World</h1>
+        <p class="subtitle">Claude Code ワークショップ</p>
+        <span class="emoji" id="emoji">🎉</span>
+    </div>
+    <script>
+        const emojis = ['🎉', '🚀', '✨', '💡', '🔥', '⚡', '🌟', '💫', '🎯', '💻'];
+        const emojiEl = document.getElementById('emoji');
+        let i = 0;
+        setInterval(() => {
+            i = (i + 1) % emojis.length;
+            emojiEl.textContent = emojis[i];
+        }, 150);
+    </script>
+</body>
+</html>
